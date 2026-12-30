@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KPSS Çalışma Programı Oluşturucu (Ücretsiz) · Sorpra</title>
+<meta name="description" content="Müsait günlerini ve günde kaç saat çalışabileceğini seç; KPSS GY-GK ders ağırlıklarına göre örnek haftalık çalışma programın hazırlansın.">
+<link rel="canonical" href="https://sorpra.vercel.app/araclar/kpss-calisma-programi-olustur/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="KPSS Çalışma Programı Oluşturucu (Ücretsiz)">
+<meta property="og:description" content="Müsait günlerini ve günde kaç saat çalışabileceğini seç; KPSS GY-GK ders ağırlıklarına göre örnek haftalık çalışma programın hazırlansın.">
+<meta property="og:url" content="https://sorpra.vercel.app/araclar/kpss-calisma-programi-olustur/">
+<meta property="og:image" content="https://sorpra.vercel.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16181D">
+<link rel="icon" href="/img/logo.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "KPSS Çalışma Programı Oluşturucu (Ücretsiz)", "url": "https://sorpra.vercel.app/araclar/kpss-calisma-programi-olustur/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "tr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "publisher": {"@type": "Organization", "name": "midstudio", "url": "https://sorpra.vercel.app/", "logo": {"@type": "ImageObject", "url": "https://sorpra.vercel.app/img/logo.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sorpra", "item": "https://sorpra.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Program oluşturucu", "item": "https://sorpra.vercel.app/araclar/kpss-calisma-programi-olustur/"}]}</script>
+</head>
+<body>
+<header class="ust"><a class="ad" href="/"><img src="/img/logo.png" alt="">SORPRA</a>
+  <nav><a href="/rehber/">Rehber</a><a href="/araclar/kpss-net-hesaplama/">Araçlar</a><a href="/ozel-ders/">Özel Ders</a></nav></header>
+<div class="ilerleme"><span></span></div>
+<main class="sayfa">
+<p class="yol"><a href="/">Sorpra</a> › Araçlar › Program oluşturucu</p>
+<h1>KPSS Çalışma Programı Oluşturucu</h1>
+<div class="cizgi"></div>
+<p class="ozet">Saatini söyle, programını yazayım.</p>
+<p>Hangi günler ve günde yaklaşık kaç saat çalışabileceğini seç. Araç, KPSS Genel Yetenek-Genel Kültür ders ağırlıklarına göre (Türkçe ve Matematik 30'ar, Tarih 27, Coğrafya 18, Vatandaşlık 9, Güncel Bilgiler 6 soru) örnek bir haftalık program hazırlar. Bu bir başlangıç iskeletidir; kendi eksiklerine göre değiştir.</p>
+<div class="kutu">
+<p><strong>Çalışabileceğin günler</strong></p>
+<p id="gunler"></p>
+<p><strong>Günde yaklaşık kaç saat?</strong>
+<select id="saat" style="font-size:17px;padding:6px;border:2px solid #16181D;border-radius:8px">
+<option value="1">1 saat</option><option value="2" selected>2 saat</option><option value="3">3 saat</option><option value="4">4 saat</option><option value="5">5 saat</option><option value="6">6 saat</option></select></p>
+<p><label><input type="checkbox" id="tekrar" checked> Haftanın son çalışma gününü tekrar ve yanlış analizine ayır</label></p>
+<p><button id="olustur" style="font-family:Oswald,sans-serif;font-size:18px;background:#C8211B;color:#fff;border:0;padding:12px 24px;border-radius:12px;cursor:pointer">Programımı oluştur</button></p>
+</div>
+<div id="sonuc"></div>
+<p class="not">Programı uygulamadan önce <a href="/rehber/kpss-calisma-programi-nasil-yapilir/">KPSS çalışma programı nasıl yapılır?</a> yazısını okumanı öneririz. Sorpra Özel Ders'te bu program senin hatalarına göre her hafta yeniden şekillenir.</p>
+<script>
+(function(){
+  var G=["Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi","Pazar"];
+  var gk=document.getElementById('gunler');
+  G.forEach(function(g,i){var l=document.createElement('label');l.style.marginRight='12px';l.style.display='inline-block';
+    l.innerHTML='<input type="checkbox" value="'+i+'"'+(i<6?' checked':'')+'> '+g;gk.appendChild(l);});
+  // Ana blok: odak isteyen ağır dersler sırayla; küçük blok: diğer dersler sırayla
+  var ANA=["Matematik","Türkçe","Tarih"];
+  var KUCUK=["Coğrafya","Vatandaşlık","Tarih","Coğrafya","Güncel Bilgiler","Matematik soru tekrarı","Paragraf soruları"];
+  function olustur(){
+    var gunler=[].slice.call(gk.querySelectorAll('input:checked')).map(function(c){return +c.value;});
+    var saat=+document.getElementById('saat').value, tekrar=document.getElementById('tekrar').checked;
+    var out=document.getElementById('sonuc');
+    if(!gunler.length){out.innerHTML='<p style="color:#C8211B">En az bir gün seç.</p>';return;}
+    var calisma=gunler.slice(); var tekrarGun=null;
+    if(tekrar && calisma.length>2){tekrarGun=calisma.pop();}
+    var ana=[],kucuk=[],ki=0;
+    calisma.forEach(function(g,i){var a=ANA[i%3];ana.push(a);
+      var k=KUCUK[ki%KUCUK.length];ki++; if(k.indexOf(a)===0){k=KUCUK[ki%KUCUK.length];ki++;} kucuk.push(k);});
+    var anaDk=Math.round(saat*60*0.55), kucukDk=Math.round(saat*60*0.30), soruDk=saat*60-anaDk-kucukDk;
+    var h='<table><tr><th>Gün</th><th>Ana ders ('+anaDk+' dk)</th><th>Küçük ders ('+kucukDk+' dk)</th><th>Soru ('+soruDk+' dk)</th></tr>';
+    calisma.forEach(function(g,i){var k=kucuk[i];
+      h+='<tr><td><strong>'+G[g]+'</strong></td><td>'+ana[i]+'</td><td>'+k+'</td><td>Günün konularından</td></tr>';});
+    if(tekrarGun!==null)h+='<tr><td><strong>'+G[tekrarGun]+'</strong></td><td colspan="3">Haftalık tekrar: o hafta çalıştığın konulardan soru çöz, yanlışlarını sebebine göre ayır</td></tr>';
+    h+='</table><p>Haftalık toplam: yaklaşık <strong>'+(gunler.length*saat)+' saat</strong>. Program bozulursa telafi etmeye çalışma; kaldığın yerden devam et.</p>';
+    out.innerHTML=h;
+  }
+  document.getElementById('olustur').addEventListener('click',olustur);
+})();
+</script>
+
+<div class="cta">
+  <p class="h">Bahane yok, soru var.</p>
+  <p>KPSS GY-GK için konu konu soru çöz, açıklamayı anında gör.</p>
+  <a class="btn" href="/indir/">Sorpra'yı ücretsiz indir</a>
+</div>
+<p class="not">Sorpra bağımsız bir uygulamadır; ÖSYM veya herhangi bir kamu kurumuyla bağlantısı yoktur. Resmi sınav bilgileri için <a href="https://www.osym.gov.tr">osym.gov.tr</a>.</p>
+</main>
+<footer><a href="/">Sorpra</a> · <a href="/rehber/">KPSS rehberi</a> · <a href="/ozel-ders/">Özel Ders</a> · <a href="/soru-hazirlama/">Sorular nasıl hazırlanıyor?</a> · <a href="/kpss-abi/">KPSS Abi</a> · <a href="/gizlilik/">Gizlilik</a></footer>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

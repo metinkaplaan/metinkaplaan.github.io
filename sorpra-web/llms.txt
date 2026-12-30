@@ -5,7 +5,7 @@
 ## Temel bilgiler
 - Dersler: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, Güncel Bilgiler
 - Kimler için: Lisans, önlisans ve ortaöğretim düzeyinde KPSS GY-GK adayları
-- Sorular: KPSS formatına uygun hazırlanmış özgün alıştırma sorularıdır; geçmiş yıllarda sorulmuş resmi sınav soruları değildir
+- Sorular: KPSS formatına uygun hazırlanmış özgün alıştırma sorularıdır; geçmiş yıllarda sorulmuş resmi sınav soruları değildir. Yapay zekâ destekli üretilir, ayrı bir denetim aşamasından ve örneklem kontrolünden geçer
 - Ücretsiz: Konu konu soru çözme, açıklamalı çözüm, yanlışlar kutusu, karne, Hızlı 5, günlük hatırlatma (reklamlı)
 - Özel Ders (isteğe bağlı abonelik): Kişisel haftalık çalışma programı, "Çalıştın mı? Kanıtla." soru döngüsü, konu haritası, sınava geri sayım, yanlışların zamanında tekrarı, haftalık koç raporu, reklamsız kullanım. Aylık ₺79,99 veya yıllık ₺499,99; yıllık planda 7 gün ücretsiz deneme
 - Konu anlatımı yoktur; Sorpra ne çalışılacağını söyler ve öğrenilip öğrenilmediğini soruyla sınar
@@ -18,3 +18,20 @@
 - [Gizlilik politikası](https://sorpra.vercel.app/gizlilik/)
 - [KPSS rehberi](https://sorpra.vercel.app/rehber/)
 - [KPSS net hesaplama aracı](https://sorpra.vercel.app/araclar/kpss-net-hesaplama/)
+- [KPSS çalışma programı oluşturucu](https://sorpra.vercel.app/araclar/kpss-calisma-programi-olustur/)
+- [KPSS konu takip çizelgesi](https://sorpra.vercel.app/araclar/kpss-konu-takip/)
+- [Özel Ders nasıl çalışır?](https://sorpra.vercel.app/ozel-ders/): Sorpra'nın isteğe bağlı koçluk sisteminin ayrıntıları
+- [Sorular nasıl hazırlanıyor?](https://sorpra.vercel.app/soru-hazirlama/): Yapay zekâ destekli üretim, bağımsız denetim ve örneklem kontrolü
+- [KPSS Abi kimdir?](https://sorpra.vercel.app/kpss-abi/): Rehber yazılarının yazarının KPSS hikâyesi
+
+## Rehber yazıları
+- [KPSS Yanlış Analizi Nasıl Yapılır? Netini Artırmanın En Hızlı Yolu](https://sorpra.vercel.app/rehber/kpss-yanlis-analizi-nasil-yapilir/): KPSS'de netin neden artmıyor? Yanlışlarını bilgi eksiği, yorum hatası ve dikkatsizlik olarak ayırıp her birine ne yapman gerektiğini adım adım anlatıyoruz.
+- [KPSS Çalışma Programı Nasıl Yapılır? Gerçekçi ve Sürdürülebilir Bir Plan](https://sorpra.vercel.app/rehber/kpss-calisma-programi-nasil-yapilir/): KPSS GY-GK için haftalık çalışma programı nasıl hazırlanır? Ders ağırlıkları, müsait saatler, tekrar günleri ve programı bozmadan sürdürmenin yolları.
+- [Çalışanlar İçin KPSS Hazırlığı: Az Zamanla Nasıl Verimli Çalışılır?](https://sorpra.vercel.app/rehber/calisanlar-icin-kpss-hazirligi/): Tam zamanlı çalışırken KPSS'ye hazırlanmak mümkün mü? Günde 1-2 saatle verimli çalışmanın, ölü zamanları değerlendirmenin ve motivasyonu korumanın yolları.
+- [2027 KPSS A Grubu: Kimler Girmeli, Memurluk İçin 2028'i mi Beklemeli?](https://sorpra.vercel.app/rehber/2027-kpss-a-grubu-kimler-girmeli/): 2027'de yalnızca KPSS A Grubu sınavı var. Hangi adaylar 2027'ye girmeli, B grubu memur kadrolarını hedefleyenler neden 2028'e hazırlanmalı? Tarihler ve hazırlık planı.
+- [Sıfırdan KPSS Matematik: Temeli Olmayanlar İçin Yol Haritası](https://sorpra.vercel.app/rehber/sifirdan-kpss-matematik/): Matematik temelin yoksa KPSS'ye nasıl hazırlanmalısın? Hangi konudan başlanır, hangi sırayla ilerlenir ve en sık yapılan hatalar neler?
+- [KPSS A Grubu ve B Grubu Arasındaki Fark Nedir?](https://sorpra.vercel.app/rehber/kpss-a-grubu-b-grubu-farki/): KPSS A Grubu ve B Grubu kadrolar, kullanılan puan türleri (P3, P93, P94), sınavların hangi yıllarda yapıldığı ve hangisine hazırlanman gerektiği.
+- [2028 KPSS Lisans (B Grubu, P3) Hazırlık Rehberi](https://sorpra.vercel.app/rehber/2028-kpss-lisans-hazirlik/): Genel memur kadroları için 2028 KPSS Lisans (B grubu, P3) sınavına nasıl hazırlanılır? Sınav yapısı, P3 puanı ve uzun süreli hazırlık planı.
+- [2028 KPSS Önlisans (P93) Hazırlık Rehberi](https://sorpra.vercel.app/rehber/2028-kpss-onlisans-hazirlik/): Önlisans mezunları için 2028 KPSS sınavına (P93) nasıl hazırlanılır? Sınav yapısı, dersler ve uzun süreli çalışma planı.
+- [2028 KPSS Ortaöğretim (P94) Hazırlık Rehberi](https://sorpra.vercel.app/rehber/2028-kpss-ortaogretim-hazirlik/): Lise mezunları için 2028 KPSS Ortaöğretim sınavına (P94) nasıl hazırlanılır? Sınav yapısı, dersler ve uzun süreli çalışma planı.
+- [Çocuklu Anneler İçin KPSS Hazırlığı: Bölünen Zamanla Nasıl Çalışılır?](https://sorpra.vercel.app/rehber/cocuklu-anneler-icin-kpss-hazirligi/): Çocuk bakımıyla KPSS hazırlığını birlikte yürütmek: kısa çalışma blokları, uyku saatlerini değerlendirme, aileden destek isteme ve gerçekçi hedefler.
