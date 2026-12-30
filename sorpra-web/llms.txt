@@ -1,0 +1,18 @@
+# Sorpra
+
+> Sorpra, KPSS Genel Yetenek ve Genel Kültür (GY-GK) sınavına hazırlananlar için Türkçe bir mobil soru bankası uygulamasıdır. Android ve iOS'ta, Türkiye'deki mağazalarda ücretsiz olarak indirilebilir. Sorpra bağımsız bir uygulamadır; ÖSYM veya herhangi bir kamu kurumuyla bağlantısı yoktur.
+
+## Temel bilgiler
+- Dersler: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, Güncel Bilgiler
+- Kimler için: Lisans, önlisans ve ortaöğretim düzeyinde KPSS GY-GK adayları
+- Sorular: KPSS formatına uygun hazırlanmış özgün alıştırma sorularıdır; geçmiş yıllarda sorulmuş resmi sınav soruları değildir
+- Ücretsiz: Konu konu soru çözme, açıklamalı çözüm, yanlışlar kutusu, karne, Hızlı 5, günlük hatırlatma (reklamlı)
+- Özel Ders (isteğe bağlı abonelik): Kişisel haftalık çalışma programı, "Çalıştın mı? Kanıtla." soru döngüsü, konu haritası, sınava geri sayım, yanlışların zamanında tekrarı, haftalık koç raporu, reklamsız kullanım. Aylık ₺79,99 veya yıllık ₺499,99; yıllık planda 7 gün ücretsiz deneme
+- Konu anlatımı yoktur; Sorpra ne çalışılacağını söyler ve öğrenilip öğrenilmediğini soruyla sınar
+- Hesap açmadan kullanılabilir
+
+## Bağlantılar
+- [Ana sayfa](https://sorpra.vercel.app/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.midstudio.sorpra)
+- [App Store](https://apps.apple.com/tr/app/kpss-soru-bankas%C4%B1-sorpra/id6834203000?l=tr)
+- [Gizlilik politikası](https://sorpra.vercel.app/gizlilik/)

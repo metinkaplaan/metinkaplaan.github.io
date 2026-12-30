@@ -1,5 +1,31 @@
+# Sorpra tanıtım sitesi: tamamı herkese açık tanıtım içeriğidir.
 User-agent: *
 Allow: /
 Disallow: /indir/
+
+# Yapay zekâ arama tarayıcıları (arama ve cevap için)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
 
 Sitemap: https://sorpra.vercel.app/sitemap.xml
