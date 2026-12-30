@@ -127,10 +127,13 @@
   }
   if ((android || ios) && uygulamaIci) document.getElementById("ipucu").style.display = "block";
 
-  // Instagram/TikTok dışındaysa beklemeden mağazaya git.
-  if (!uygulamaIci) {
-    if (android) location.replace(PLAY_INTENT);
-    else if (ios) location.replace(i.href);
+  // Açılır açılmaz mağazaya git (Instagram/TikTok içinde de dene).
+  // Otomatik geçiş olmazsa sayfa, düğmeleriyle yedek olarak kalır.
+  if (android) {
+    location.href = PLAY_INTENT;
+  } else if (ios) {
+    location.href = "itms-apps://apps.apple.com/tr/app/id6834203000";
+    setTimeout(function () { if (!document.hidden) location.href = i.href; }, 900);
   }
 })();
 </script>
