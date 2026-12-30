@@ -49,24 +49,26 @@
 </table>
 </div>
 <h2>KPSS neti nasıl hesaplanır?</h2>
-<p>KPSS'de her 4 yanlış cevap 1 doğru cevabı götürür. Örneğin Türkçe'de 24 doğru 8 yanlış yaptıysan netin 24 − (8 ÷ 4) = <strong>22</strong> olur. Boş bıraktığın sorular netini düşürmez.</p>
+<p>KPSS'de her 4 yanlış cevap 1 doğru cevabı götürür. Örneğin Türkçe'de 30 sorudan 20 doğru 8 yanlış yapıp 2 soruyu boş bıraktıysan netin 20 − (8 ÷ 4) = <strong>18</strong> olur. Boş bıraktığın sorular netini düşürmez.</p>
 <h2>Net ile puan aynı şey mi?</h2>
 <p>Hayır. ÖSYM, adayların netlerini kendi aralarında karşılaştırarak standart puan hesaplar; puan, o yıl sınava girenlerin genel başarısına göre değişir. Bu yüzden bu araç tahmini puan vermez, yalnızca netini gösterir. Kesin puanlar ÖSYM tarafından açıklanır.</p>
 <h2>Netini nasıl artırırsın?</h2>
 <p>Yanlış sayın yüksekse önce yanlışlarının sebebine bak: Bilgi eksiği mi, yorum hatası mı, dikkatsizlik mi? Yöntemi <a href="/rehber/kpss-yanlis-analizi-nasil-yapilir/">KPSS yanlış analizi</a> yazısında anlattık.</p>
 <script>
 (function(){
-  var D=[["turkce", 30, "GY"], ["matematik", 30, "GY"], ["tarih", 27, "GK"], ["cografya", 18, "GK"], ["vatandaslik", 9, "GK"], ["guncel", 6, "GK"]];
+  var D=[["turkce", 30, "GY", "Türkçe"], ["matematik", 30, "GY", "Matematik"], ["tarih", 27, "GK", "Tarih"], ["cografya", 18, "GK", "Coğrafya"], ["vatandaslik", 9, "GK", "Vatandaşlık"], ["guncel", 6, "GK", "Güncel Bilgiler"]];
   function v(id,max){var x=parseInt(document.getElementById(id).value,10);if(isNaN(x)||x<0)x=0;return x;}
   function f(n){return (Math.round(n*100)/100).toLocaleString('tr-TR');}
   function hesap(){
-    var gy=0,gk=0,uyari='';
-    D.forEach(function(r){var k=r[0],n=r[1],g=r[2];var d=v(k+'_d'),y=v(k+'_y');
-      if(d+y>n) uyari='Bir derste doğru ve yanlış toplamı soru sayısını geçemez.';
-      var net=d-y/4; document.getElementById(k+'_n').textContent=(d||y)?f(net):'–';
+    var gy=0,gk=0,hatali=[];
+    D.forEach(function(r){var k=r[0],n=r[1],g=r[2],ad=r[3];var d=v(k+'_d'),y=v(k+'_y');var h=document.getElementById(k+'_n');
+      if(d+y>n){hatali.push(ad+' ('+n+' soru)');h.textContent='!';h.style.color='#C8211B';return;}
+      h.style.color='';var net=d-y/4; h.textContent=(d||y)?f(net):'–';
       if(g==='GY')gy+=net;else gk+=net;});
+    var u=document.getElementById('uyari');
+    if(hatali.length){u.textContent='Doğru ve yanlış toplamı soru sayısını geçemez: '+hatali.join(', ')+'. Bu ders düzeltilene kadar toplama katılmaz.';u.style.display='block';}
+    else{u.style.display='none';}
     document.getElementById('gy').textContent=f(gy);document.getElementById('gk').textContent=f(gk);document.getElementById('top').textContent=f(gy+gk);
-    var u=document.getElementById('uyari');u.textContent=uyari;u.style.display=uyari?'block':'none';
   }
   document.querySelectorAll('.hesap input').forEach(function(i){i.addEventListener('input',hesap);});
 })();

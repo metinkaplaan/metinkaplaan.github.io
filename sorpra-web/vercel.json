@@ -5,23 +5,58 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     },
     {
       "source": "/img/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
     },
     {
       "source": "/fonts.css",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
     }
   ],
   "redirects": [
-    { "source": "/indir", "destination": "/indir/", "permanent": true },
-    { "source": "/privacy/", "destination": "/gizlilik/", "permanent": true }
+    {
+      "source": "/indir",
+      "destination": "/indir/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/gizlilik/",
+      "permanent": true
+    },
+    {
+      "source": "/rehber/2027-kpss-lisans-hazirlik/",
+      "destination": "/rehber/2027-kpss-a-grubu-kimler-girmeli/",
+      "permanent": true
+    }
   ]
 }
