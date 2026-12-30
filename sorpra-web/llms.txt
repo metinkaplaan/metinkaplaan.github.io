@@ -16,3 +16,5 @@
 - [Google Play](https://play.google.com/store/apps/details?id=com.midstudio.sorpra)
 - [App Store](https://apps.apple.com/tr/app/kpss-soru-bankas%C4%B1-sorpra/id6834203000?l=tr)
 - [Gizlilik politikası](https://sorpra.vercel.app/gizlilik/)
+- [KPSS rehberi](https://sorpra.vercel.app/rehber/)
+- [KPSS net hesaplama aracı](https://sorpra.vercel.app/araclar/kpss-net-hesaplama/)

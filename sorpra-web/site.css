@@ -1,0 +1,33 @@
+:root{--ink:#16181D;--paper:#FBFAF5;--cream:#F3EEE3;--red:#C8211B;--grid:#E3E7EF;--pen:#1F3A8A}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.7;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
+a{color:var(--pen)}
+.ust{background:var(--ink);color:var(--cream);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
+.ust .ad{font-family:"Oswald",sans-serif;letter-spacing:4px;font-weight:500;display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--cream)}
+.ust img{width:28px;height:28px;border-radius:7px}
+.ust nav a{font-family:"Oswald",sans-serif;letter-spacing:1px;font-size:14px;margin-left:16px;text-decoration:none;color:#C9C2B4}
+.ilerleme{height:6px;background:var(--cream)}.ilerleme span{display:block;height:100%;width:22%;background:var(--red)}
+.sayfa{max-width:760px;margin:0 auto;padding:34px 22px 40px;background:var(--paper);border-right:8px solid var(--red);min-height:70vh}
+.yol{font-size:13px;color:#6b6f76;margin:0 0 14px}.yol a{color:#6b6f76}
+h1{font-family:"Oswald",sans-serif;font-weight:700;font-size:38px;line-height:1.15;margin:0}
+.cizgi{width:110px;height:6px;background:var(--red);margin:12px 0 10px}
+.ozet{font-family:"Caveat",cursive;font-weight:700;color:var(--pen);font-size:27px;line-height:1.2;margin:0 0 8px}
+.meta{font-size:13px;color:#6b6f76;margin:0 0 24px}
+h2{font-family:"Oswald",sans-serif;font-weight:700;font-size:26px;margin:34px 0 8px}
+h3{font-family:"Oswald",sans-serif;font-weight:500;font-size:20px;margin:22px 0 4px}
+.kutu{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:16px 18px;margin:18px 0}
+.kutu.k{border-color:var(--red)}
+.hoca-not{font-family:"Caveat",cursive;font-weight:700;color:var(--red);font-size:24px;line-height:1.25;margin:20px 0;padding-left:14px;border-left:4px solid var(--red)}
+table{border-collapse:collapse;width:100%;margin:14px 0;background:#fff;font-size:15px}
+th,td{border:1px solid #cfd3da;padding:8px 10px;text-align:left}th{background:var(--ink);color:var(--cream);font-family:"Oswald",sans-serif;font-weight:500;letter-spacing:.5px}
+.cta{background:var(--ink);color:var(--cream);border-radius:14px;padding:22px;margin:36px 0 10px;text-align:center}
+.cta p{margin:0 0 4px}.cta .h{font-family:"Caveat",cursive;font-weight:700;font-size:28px;color:#F3EEE3}
+.cta a.btn{display:inline-block;margin-top:12px;font-family:"Oswald",sans-serif;font-size:18px;background:var(--red);color:#fff;text-decoration:none;padding:12px 26px;border-radius:12px}
+.liste a{display:block;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:14px 18px;margin:12px 0;text-decoration:none;color:var(--ink)}
+.liste a strong{font-family:"Oswald",sans-serif;font-size:20px;display:block}.liste a span{color:#5b5f66;font-size:15px}
+.not{font-size:13px;color:#6b6f76;margin-top:26px}
+footer{background:var(--ink);color:#C9C2B4;padding:24px 22px;font-size:14px;text-align:center}footer a{color:var(--cream)}
+/* hesaplayıcı */
+.hesap{width:100%;border-collapse:collapse}.hesap td,.hesap th{padding:8px}.hesap input{width:70px;font-size:17px;padding:6px;border:2px solid var(--ink);border-radius:8px;text-align:center;font-family:inherit}
+.sonuc{font-family:"Oswald",sans-serif;font-size:20px}.buyuk{font-family:"Oswald",sans-serif;font-size:40px;color:var(--red);line-height:1}
+@media(max-width:640px){h1{font-size:30px}.ust nav{display:none}.sayfa{padding:26px 16px 34px}.hesap input{width:54px}}
